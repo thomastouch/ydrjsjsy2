@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- 输入框 -->
+    <EditText
+        android:id="@+id/input_field"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:background="#E0E0E0"
+        android:gravity="end|center_vertical"
+        android:text="0.0"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- 按钮1（7） -->
+    <Button
+        android:id="@+id/btn_7"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="7"
+        app:layout_constraintTop_toBottomOf="@id/input_field"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btn_8"/>
+
+    <!-- 按钮2（8） -->
+    <Button
+        android:id="@+id/btn_8"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="8"
+        app:layout_constraintTop_toBottomOf="@id/input_field"
+        app:layout_constraintStart_toEndOf="@id/btn_7"
+        app:layout_constraintEnd_toStartOf="@id/btn_9"/>
+
+    <!-- 按钮3（9） -->
+    <Button
+        android:id="@+id/btn_9"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="9"
+        app:layout_constraintTop_toBottomOf="@id/input_field"
+        app:layout_constraintStart_toEndOf="@id/btn_8"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- 按钮4（+） -->
+    <Button
+        android:id="@+id/btn_plus"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="+"
+        app:layout_constraintTop_toBottomOf="@id/input_field"
+        app:layout_constraintStart_toEndOf="@id/btn_9"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- 后续按钮（4-6/*、1-3/+、.-0/-）同理，参考上述结构 -->
+    <!-- 示例：按钮5（4） -->
+
+    <!-- 依此类推，完成所有按钮 -->
+</androidx.constraintlayout.widget.ConstraintLayout>
+   
